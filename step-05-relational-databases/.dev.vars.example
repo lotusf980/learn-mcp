@@ -1,0 +1,5 @@
+# Copy this file to .dev.vars for local development (never commit .dev.vars).
+# Generate a secret with: node -e "console.log(require('crypto').randomBytes(32).toString('hex'))"
+BETTER_AUTH_SECRET=replace-with-a-random-64-hex-character-secret
+BETTER_AUTH_URL=http://localhost:8787
+DATABASE_URL=psql 'postgresql://neondb_owner:np'
