@@ -1,0 +1,12 @@
+# Local development variables for learn-mcp-step-06 (copy to .dev.vars; never commit .dev.vars)
+BETTER_AUTH_SECRET=replace-with-random-64-hex-secret
+BETTER_AUTH_URL=http://localhost:8787
+
+# Owner connection string for the Neon dev branch (used ONLY by npm run db:migrate and npm run db:seed)
+DATABASE_URL=postgresql://neondb_owner:REPLACE_PASSWORD@ep-your-dev-branch.aws.neon.tech/neondb?sslmode=require
+
+# Least-privilege connector role (stockroom_connector, NOBYPASSRLS) used by Hyperdrive locally
+CLOUDFLARE_HYPERDRIVE_LOCAL_CONNECTION_STRING_HYPERDRIVE=postgresql://stockroom_connector:REPLACE_CONNECTOR_PASSWORD@ep-your-dev-branch-pooler.aws.neon.tech/neondb?sslmode=require
+
+# Optional separate production owner URL when applying migrations to the step-06 production branch
+# NEON_PROD_DATABASE_URL=postgresql://neondb_owner:REPLACE_PASSWORD@ep-your-prod-branch.aws.neon.tech/neondb?sslmode=require

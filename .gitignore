@@ -12,6 +12,8 @@ coverage/
 .dev.vars
 .dev.vars.*
 !.dev.vars.example
+.secrets
+.secrets.*
 .env
 .env.*
 !.env.example
